@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_marginTop="100dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:layout_margin="10dp"
+            android:background="@drawable/txt_style"
+            android:id="@+id/edtFirstName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="نام" />
+
+        <EditText
+            android:layout_margin="10dp"
+            android:background="@drawable/txt_style"
+            android:id="@+id/edtLastName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="نام خانوادگی" />
+
+        <EditText
+            android:layout_margin="10dp"
+            android:background="@drawable/txt_style"
+            android:id="@+id/edtAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="سن"
+            android:inputType="number" />
+
+        <EditText
+            android:layout_margin="10dp"
+            android:background="@drawable/txt_style"
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ایمیل"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:layout_margin="10dp"
+            android:background="@drawable/txt_style"
+            android:id="@+id/edtComment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="نظر شما"
+            android:minLines="3"
+            android:gravity="top" />
+
+        <!-- Captcha -->
+        <TextView
+            android:background="@drawable/txt_style"
+            android:id="@+id/txtCaptcha"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:paddingTop="16dp" />
+
+        <EditText
+            android:layout_margin="10dp"
+
+            android:background="@drawable/txt_style"
+            android:id="@+id/edtCaptchaAnswer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="حاصل جمع را وارد کنید"
+            android:inputType="number" />
+
+        <Button
+            android:background="@drawable/btn_style"
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ثبت نظر"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>

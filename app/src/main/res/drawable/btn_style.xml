@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- حالت کلیک -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#303F9F"/>
+            <corners android:radius="50dp"/>
+        </shape>
+    </item>
+
+    <!-- حالت عادی -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#ebcf62"/>
+            <corners android:radius="16dp"/>
+        </shape>
+    </item>
+
+</selector>
